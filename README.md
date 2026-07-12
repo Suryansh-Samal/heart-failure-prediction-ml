@@ -4,7 +4,7 @@ A machine learning project that compares the performance of multiple classificat
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 The objective of this project is to analyze the Heart Failure Clinical Records dataset, perform exploratory data analysis (EDA), visualize important features, and compare the performance of multiple machine learning classification models.
 
@@ -20,7 +20,7 @@ The project includes:
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -31,7 +31,7 @@ The project includes:
 
 ---
 
-## 🤖 Machine Learning Models
+## Machine Learning Models
 
 The following classification models were trained and evaluated:
 
@@ -42,13 +42,13 @@ The following classification models were trained and evaluated:
 
 ---
 
-## 🏆 Best Performing Model
+## Best Performing Model
 
 Based on the evaluation conducted in this project, the **Random Forest Classifier** achieved the highest accuracy among the evaluated models.
 
 > *Note: Results may vary slightly depending on the train-test split and random state.*
 
-## 📊 Dataset
+## Dataset
 
 **Dataset:** Heart Failure Clinical Records Dataset
 
@@ -59,7 +59,7 @@ The dataset contains clinical records of patients with heart failure and is used
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 heart-failure-prediction-ml/
@@ -83,7 +83,7 @@ heart-failure-prediction-ml/
 
 ---
 
-## 📈 Visualizations
+## Visualizations
 
 The project generates multiple visualizations automatically, including:
 
@@ -98,11 +98,11 @@ Generated plots are saved inside the **images/** folder.
 
 ---
 
-## 📷 Sample Visualizations
+## Sample Visualizations
 
 ### Age Distribution
 
-![Age Distribution](images/age_distribution.png)
+![Age Distribution](images/age_by_death_event.png)
 
 ### Death Event Distribution
 
@@ -118,7 +118,7 @@ Generated plots are saved inside the **images/** folder.
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 Clone the repository:
 
@@ -155,7 +155,7 @@ data/
 
 ---
 
-## ▶️ Running the Project
+## Running the Project
 
 Run the visualization script:
 
@@ -171,7 +171,7 @@ python src/model_comparison.py
 
 ---
 
-## 📌 Features
+## Features
 
 - Exploratory Data Analysis (EDA)
 - Multiple machine learning models
@@ -182,7 +182,7 @@ python src/model_comparison.py
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Hyperparameter tuning
 - Cross-validation
@@ -192,7 +192,7 @@ python src/model_comparison.py
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Suryansh**
 
