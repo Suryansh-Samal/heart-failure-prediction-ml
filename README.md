@@ -1,4 +1,4 @@
-# ❤️ Heart Failure Prediction using Machine Learning
+# Heart Failure Prediction using Machine Learning
 
 A machine learning project that compares the performance of multiple classification models for predicting heart failure events using the **Heart Failure Clinical Records Dataset** from Kaggle.
 
